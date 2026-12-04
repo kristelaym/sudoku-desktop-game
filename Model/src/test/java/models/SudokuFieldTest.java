@@ -1,6 +1,7 @@
 package models;
 
 import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
+import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.junit.jupiter.api.Test;
@@ -27,4 +28,15 @@ public class SudokuFieldTest {
             assertTrue(field3.compareTo(field1) > 0);
         });
     }
+
+    @Test
+    void testSetValue() {
+        SudokuField field = new SudokuField(1);
+
+        field.setValue(5);
+
+        assertEquals(5, field.getValue());
+    }
+    
+
 }
